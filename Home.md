@@ -3,7 +3,15 @@ This space is designed to provide a comprehensive overview of our project's road
 
 ## Key Sections:
 
-### Project Roadmap: An outline of our goals, milestones, and future enhancements. Track our progress and see what’s next.
+### Project Roadmap: 
+* Q3 2024:
+Version 1.0 Release: Launch with core task management features, user authentication, and a responsive design.
+* Q4 2024:
+Collaboration Features: Introduce shared task lists, real-time updates, and commenting functionalities.
+* Q1 2025:
+User Experience Enhancements: Integrate with calendar apps, introduce advanced search and filtering options, and improve notification systems.
+* Q2 2025:
+Expanding Integrations: Develop an API for third-party integrations, release native mobile apps, and incorporate voice command functionality.
 
 ### Current Status: A snapshot of where we are now, including completed features, ongoing work, and any issues.
 
