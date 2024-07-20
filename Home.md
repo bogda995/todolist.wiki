@@ -1,5 +1,4 @@
 # Welcome to the TodoList project wiki! 
-This space is designed to provide a comprehensive overview of our project's roadmap, current status, and detailed documentation.
 
 ## Key Sections:
 
@@ -12,6 +11,14 @@ Collaboration Features: Introduce shared task lists, real-time updates, and comm
 User Experience Enhancements: Integrate with calendar apps, introduce advanced search and filtering options, and improve notification systems.
 * Q2 2025:
 Expanding Integrations: Develop an API for third-party integrations, release native mobile apps, and incorporate voice command functionality.
+
+**Future Enhancements**
+Artificial Intelligence: 
+
+***
+Integrate AI to suggest task prioritization.
+Custom Themes: Allow users to personalize the appearance of their TodoList.
+Advanced Analytics: Provide insights into task completion rates and productivity.
 
 ### Current Status: A snapshot of where we are now, including completed features, ongoing work, and any issues.
 
