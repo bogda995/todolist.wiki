@@ -91,7 +91,7 @@ Saving and Loading Tasks
 
 The app saves your tasks to local storage, so your tasks are preserved even if you refresh the page. When you load the app, tasks from both the "Todo" and "Done" lists are automatically retrieved and displayed.
 
-### ## Saving Tasks:
+### Saving Tasks:
 
 Tasks are automatically saved to local storage whenever you add, edit, delete, or mark them as done.
 Loading Tasks:
