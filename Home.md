@@ -14,11 +14,11 @@ Expanding Integrations: Develop an API for third-party integrations, release nat
 
 **Future Enhancements**
 Artificial Intelligence: 
-
-***
-Integrate AI to suggest task prioritization.
-Custom Themes: Allow users to personalize the appearance of their TodoList.
-Advanced Analytics: Provide insights into task completion rates and productivity.
+_Integrate AI to suggest task prioritization._
+Custom Themes: 
+_Allow users to personalize the appearance of their TodoList._
+Advanced Analytics: 
+_Provide insights into task completion rates and productivity._
 
 ### Current Status: A snapshot of where we are now, including completed features, ongoing work, and any issues.
 
