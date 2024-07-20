@@ -13,12 +13,13 @@ User Experience Enhancements: Integrate with calendar apps, introduce advanced s
 Expanding Integrations: Develop an API for third-party integrations, release native mobile apps, and incorporate voice command functionality.
 
 **Future Enhancements**
-Artificial Intelligence: 
-_Integrate AI to suggest task prioritization._
-Custom Themes: 
-_Allow users to personalize the appearance of their TodoList._
-Advanced Analytics: 
-_Provide insights into task completion rates and productivity._
+
+> Artificial Intelligence: 
+> _Integrate AI to suggest task prioritization._
+> Custom Themes: 
+> _Allow users to personalize the appearance of their TodoList._
+> Advanced Analytics: 
+> _Provide insights into task completion rates and productivity._
 
 ***
 
