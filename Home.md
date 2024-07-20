@@ -1,6 +1,6 @@
 # Welcome to the TodoList project wiki! 
 
-## Key Sections:
+***
 
 ### Project Roadmap: 
 * Q3 2024:
@@ -19,6 +19,8 @@ Custom Themes:
 _Allow users to personalize the appearance of their TodoList._
 Advanced Analytics: 
 _Provide insights into task completion rates and productivity._
+
+***
 
 ### Current Status: A snapshot of where we are now, including completed features, ongoing work, and any issues.
 
